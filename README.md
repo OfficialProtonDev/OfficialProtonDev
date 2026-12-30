@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-I've been programming for 10+ years, and am currently pursuing a degree in Computer Science.
-At the same time, I've been passionately self-learning many new concepts and tools every day to help me build amazing personal projects.
+I'm Billy, a software developer in Hamilton, New Zealand. I build AI agents and the production software they work in, mostly in TypeScript, C# and React.
 
 **Current Project:**
 
@@ -25,16 +24,6 @@ I am currently solely responsible for the end-to-end development of a real-world
 **My top AI tools are:**
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
-
-### 🔭 Projects I’m working on:
-
-[![Solana](https://img.shields.io/badge/Solana-Media_Verification_System-45ABFF?logo=solana&logoColor=fff&labelColor=9945FF)](https://github.com/OfficialProtonDev/Media-Verifier) <br/>
-[![React](https://img.shields.io/badge/Next.js-AI_Coding_Interview_Simulation-45ABFF?logo=next.js&logoColor=white&labelColor=000000)](https://devprep-aaoe.onrender.com/)
-
-### 🌱 I’m learning:
-
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)](https://nextjs.org/)
 
 ### 📫 You can reach me via:
 
